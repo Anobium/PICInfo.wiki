@@ -41,7 +41,7 @@ The `search:` dialog enables basic search of the data shown.
 
 <div class="mediaobject" align="center">
 
-![graphic](./images/ChipData.PNG)
+![graphic](/images/ChipData.PNG)
 
 </div>
 
